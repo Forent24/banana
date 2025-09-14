@@ -1,0 +1,5 @@
+{
+  "name": "Studio Photo IA Nano Banana",
+  "description": "Un éditeur d'images alimenté par l'IA utilisant Gemini (Nano Banana) pour générer des photos de produits professionnelles. Téléchargez une image de produit, sélectionnez l'éclairage, la perspective et le rapport hauteur/largeur, et fournissez éventuellement une référence de style pour créer de nouveaux visuels époustouflants.",
+  "requestFramePermissions": []
+}
